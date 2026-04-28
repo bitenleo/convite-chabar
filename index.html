@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags para aparecer bonito no WhatsApp -->
+    <meta property="og:title" content="Convite Especial: Chá Bar de Beatriz & Leonardo">
+    <meta property="og:description" content="Esperamos por você no dia 06/06/2026 às 17:00! Clique para ver os detalhes.">
+    <meta property="og:type" content="website">
+    <!-- Se você tiver uma foto do casal online, coloque o link dela abaixo -->
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=500">
+
+    <title>Chá Bar - Beatriz & Leonardo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .font-cursive {
+            font-family: 'Great Vibes', cursive;
+        }
+        .bg-pattern {
+            background-color: #2c3e50;
+            background-image: url("https://www.transparenttextures.com/patterns/dark-leather.png");
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .animate-content {
+            animation: slideUp 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(30, 41, 59, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="max-w-md w-full card-glass rounded-[2.5rem] overflow-hidden animate-content">
+        <!-- Banner Superior -->
+        <div class="bg-pattern h-52 flex flex-col items-center justify-center text-white p-6 text-center relative">
+            <div class="absolute inset-0 opacity-20 bg-black"></div>
+            <div class="relative z-10">
+                <div class="mb-2 flex justify-center">
+                    <!-- Icone de Brinde Animado -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 text-yellow-500 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h2 class="text-5xl font-cursive text-yellow-500">Chá Bar</h2>
+                <p class="uppercase tracking-[0.3em] text-xs mt-2 font-light">Beatriz & Leonardo</p>
+            </div>
+        </div>
+
+        <!-- Conteúdo Principal -->
+        <div class="p-8 text-center">
+            <p class="text-gray-500 mb-8 text-sm uppercase tracking-widest font-semibold">Você é nosso convidado!</p>
+
+            <div class="space-y-8">
+                <!-- Data e Hora -->
+                <div class="flex justify-around items-center border-y border-gray-100 py-6">
+                    <div class="text-center">
+                        <p class="text-xs text-gray-400 uppercase font-bold">Sábado</p>
+                        <p class="text-2xl font-bold text-gray-800">06.JUN</p>
+                        <p class="text-xs text-gray-400">2026</p>
+                    </div>
+                    <div class="h-8 w-px bg-gray-200"></div>
+                    <div class="text-center">
+                        <p class="text-xs text-gray-400 uppercase font-bold">Início</p>
+                        <p class="text-2xl font-bold text-gray-800">17:00</p>
+                        <p class="text-xs text-gray-400">Horas</p>
+                    </div>
+                </div>
+
+                <!-- Localização -->
+                <div class="space-y-1">
+                    <span class="text-[10px] font-bold text-yellow-600 uppercase tracking-widest">Onde será a festa</span>
+                    <p class="text-xl font-bold text-gray-800">Condomínio Damha 4</p>
+                    <p class="text-gray-500 text-sm">Salão de Festas Principal</p>
+                </div>
+
+                <!-- Aviso Bebida -->
+                <div class="bg-gray-50 rounded-2xl p-4 border border-dashed border-gray-200">
+                    <p class="text-sm text-gray-600">
+                        🍹 A comida é por nossa conta,<br>
+                        <span class="font-bold text-gray-800">tragam somente sua bebida!</span>
+                    </p>
+                </div>
+
+                <!-- Botão Interativo -->
+                <div class="pt-2">
+                    <a href="https://lista.havan.com.br/Convidado/ItensListaPresente/928018" 
+                       target="_blank"
+                       class="btn-glow block w-full bg-slate-900 text-white font-bold py-5 rounded-2xl transition-all transform active:scale-95 flex items-center justify-center gap-3">
+                        <span>🎁</span> LISTA DE PRESENTES
+                    </a>
+                    <p class="text-[9px] text-gray-400 mt-3 uppercase tracking-tighter">Toque no botão acima para abrir a lista da Havan</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rodapé -->
+        <div class="bg-gray-100/50 p-6 text-center">
+            <p class="text-xs text-gray-400 font-medium">Confirme sua presença até 30/05</p>
+        </div>
+    </div>
+
+</body>
+</html>
